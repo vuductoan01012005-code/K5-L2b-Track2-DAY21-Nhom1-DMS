@@ -1,0 +1,114 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "ADAPTER_WARNING",
+      "BAD_FRAME_MAP",
+      "BAD_GROUP",
+      "DELETED_FRAME",
+      "DUPLICATE_POINT_ID",
+      "EVENT_DURATION",
+      "EVENT_OVERLAP",
+      "EVENT_RANGE",
+      "EVENT_STATE_CONFLICT",
+      "EVENT_UNKNOWN",
+      "EXPORT_CONFLICT",
+      "EXPORT_COVERAGE",
+      "EYE_AGGREGATE_MISMATCH",
+      "INVALID_COORD",
+      "MISSING_DRIVER",
+      "MISSING_FIELD",
+      "MISSING_POINT_ID",
+      "MULTIPLE_DRIVER",
+      "NO_PERMISSION",
+      "OUTSIDE_REASON",
+      "OUT_OF_FRAME_VISIBLE",
+      "REVIEW_FLAG",
+      "SCHEMA_ENUM",
+      "UNKNOWN_NO_REASON",
+      "VISIBILITY_MIN"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "4039f4dfbbf2,607761774686,65a98ec40433,a1ca501a074e,cd6e4b6b6230,d01be02aee69",
+    "by_modality": {
+      "synthetic_rgb": 48,
+      "n/a": 3,
+      "simulated_gray": 3
+    },
+    "by_scenario": {
+      "occlusion": 39,
+      "fatigue": 9,
+      "n/a": 3,
+      "distraction": 3
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1432,
+    "state_frames_unknown_any": 24,
+    "events": 5,
+    "events_confirmed": 2,
+    "events_pending": 0,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 54,
+  "by_severity": {
+    "blocker": 0,
+    "error": 18,
+    "review": 36
+  },
+  "by_rule": {
+    "BAD_GROUP": 12,
+    "EVENT_DURATION": 3,
+    "EVENT_STATE_CONFLICT": 3,
+    "EVENT_UNKNOWN": 16,
+    "REVIEW_FLAG": 1,
+    "UNKNOWN_NO_REASON": 19
+  },
+  "by_rule_severity": {
+    "BAD_GROUP": {
+      "error": 12
+    },
+    "EVENT_DURATION": {
+      "error": 3
+    },
+    "EVENT_STATE_CONFLICT": {
+      "error": 3
+    },
+    "EVENT_UNKNOWN": {
+      "review": 16
+    },
+    "REVIEW_FLAG": {
+      "review": 1
+    },
+    "UNKNOWN_NO_REASON": {
+      "review": 19
+    }
+  },
+  "by_clip": {
+    "g01-c1": 9,
+    "g01-c1r": 1,
+    "g01-c2": 3,
+    "g01-c2r": 1,
+    "g01-c3": 39,
+    "g01-c3r": 1
+  },
+  "by_modality": {
+    "synthetic_rgb": 48,
+    "n/a": 3,
+    "simulated_gray": 3
+  },
+  "by_scenario": {
+    "occlusion": 39,
+    "fatigue": 9,
+    "n/a": 3,
+    "distraction": 3
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

@@ -1,0 +1,7 @@
+clip_id,source_id,source_uri,license_id,permission_ref,subject_id,session_id,camera_id,modality,width,height,fps_num,fps_den,frame_count,sha256,scenario_tags,source_start_pts,source_end_pts,guideline_version
+g01-c1,synth-v1,../prepared/g01-c1.mp4,CC0-synthetic,perm-synth-0001,synthetic-g01,sess-g01,cam-cabin-sim,synthetic_rgb,640,480,30,1,480,da5ccfe62c58e89c6abebb6a07c5fab8326bda1274168067c41369f9af9d3cb2,fatigue,0,479,dms-lab-v1.1
+g01-c1r,lapa-test,stills:anchors,LaPa-non-commercial-teaching,lapa-licence-teaching,,,web-photo,rgb,588,588,0,1,1,stills:a7dcf8a108391af9debb0f50794b69473550634490d1dbda1657b3501ec69d34,real;lapa;pose,,,dms-lab-v1.1
+g01-c2,synth-v1,../prepared/g01-c2.mp4,CC0-synthetic,perm-synth-0001,synthetic-g01,sess-g01,cam-cabin-sim,simulated_gray,640,480,30,1,480,0d49b89caa73842c432182c3622b501feee40ec83f3f71cd1b3f27730d106681,distraction,0,479,dms-lab-v1.1
+g01-c2r,lapa-test,stills:anchors,LaPa-non-commercial-teaching,lapa-licence-teaching,,,web-photo,rgb,518,510,0,1,1,stills:4d6753aa3378e0e7611df67597acfd6eff84e1ec7c207d3f8fadbc240636dfa8,real;lapa;occlusion,,,dms-lab-v1.1
+g01-c3,synth-v1,../prepared/g01-c3.mp4,CC0-synthetic,perm-synth-0001,synthetic-g01,sess-g01,cam-cabin-sim,synthetic_rgb,640,480,30,1,480,635462c978469f9884411a3a320f15df1742624000bf541a621149cd12ce1ec4,occlusion,0,479,dms-lab-v1.1
+g01-c3r,lapa-test,stills:anchors,LaPa-non-commercial-teaching,lapa-licence-teaching,,,web-photo,rgb,718,695,0,1,1,stills:968ee7237dc24cde0c5f3bcd5b05ad723f09388a53519baba93ca990a0a4f236,real;lapa;expression,,,dms-lab-v1.1
