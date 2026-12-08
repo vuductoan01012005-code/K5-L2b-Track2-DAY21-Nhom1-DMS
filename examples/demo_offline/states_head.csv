@@ -1,0 +1,5 @@
+clip_id,driver_id,task_frame,source_frame,pts_ms,end_pts_ms,visible_track,obs,explicit,eye_left,eye_right,eye,mouth,head,gaze,review_reason,can_review,yawn_event,eyes_closed_event,phone_event
+demo-vid01,drv-demo,0,0,0.000,33.333,1,observed,1,open,open,open,closed,front,road,none,false,false,false,false
+demo-vid01,drv-demo,1,1,33.333,66.667,1,observed,0,open,open,open,closed,front,road,none,false,false,false,false
+demo-vid01,drv-demo,2,2,66.667,100.000,1,observed,0,open,open,open,closed,front,road,none,false,false,false,false
+demo-vid01,drv-demo,3,3,100.000,133.333,1,observed,0,open,open,open,closed,front,road,none,false,false,false,false

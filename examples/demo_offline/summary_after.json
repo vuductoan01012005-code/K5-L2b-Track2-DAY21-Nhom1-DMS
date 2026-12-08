@@ -1,0 +1,83 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "ADAPTER_WARNING",
+      "BAD_FRAME_MAP",
+      "BAD_GROUP",
+      "DELETED_FRAME",
+      "DUPLICATE_POINT_ID",
+      "EVENT_DURATION",
+      "EVENT_OVERLAP",
+      "EVENT_RANGE",
+      "EVENT_STATE_CONFLICT",
+      "EVENT_UNKNOWN",
+      "EXPORT_CONFLICT",
+      "EXPORT_COVERAGE",
+      "EYE_AGGREGATE_MISMATCH",
+      "INVALID_COORD",
+      "MISSING_DRIVER",
+      "MISSING_FIELD",
+      "MISSING_POINT_ID",
+      "MULTIPLE_DRIVER",
+      "NO_PERMISSION",
+      "OUTSIDE_REASON",
+      "OUT_OF_FRAME_VISIBLE",
+      "REVIEW_FLAG",
+      "SCHEMA_ENUM",
+      "UNKNOWN_NO_REASON",
+      "VISIBILITY_MIN"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "600aa9882dc0,c9c9ed438173",
+    "by_modality": {
+      "synthetic_rgb": 2
+    },
+    "by_scenario": {
+      "blink": 2
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 1,
+    "state_frames": 480,
+    "state_frames_visible": 470,
+    "state_frames_unknown_any": 0,
+    "events": 4,
+    "events_confirmed": 3,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 2,
+  "by_severity": {
+    "blocker": 0,
+    "error": 0,
+    "review": 2
+  },
+  "by_rule": {
+    "EVENT_DURATION": 1,
+    "VISIBILITY_MIN": 1
+  },
+  "by_rule_severity": {
+    "EVENT_DURATION": {
+      "review": 1
+    },
+    "VISIBILITY_MIN": {
+      "review": 1
+    }
+  },
+  "by_clip": {
+    "demo-vid01": 2
+  },
+  "by_modality": {
+    "synthetic_rgb": 2
+  },
+  "by_scenario": {
+    "blink": 2
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

@@ -1,0 +1,2 @@
+clip_id,source_id,source_uri,license_id,permission_ref,subject_id,session_id,camera_id,modality,width,height,fps_num,fps_den,frame_count,sha256,scenario_tags,source_start_pts,source_end_pts,guideline_version
+demo-vid01,synth-v1,../media/demo-vid01.mp4,CC0-synthetic,perm-synth-0001,synthetic-driver-01,sess-demo,cam-cabin-sim,synthetic_rgb,640,480,30,1,480,322d9582a5d6611fcc5e3571db399e04cd0fb425a188c6ad4d80f9bd3504be3d,blink;eyes_closed;yawn;talk;mirror;lap_not_phone;phone;phone_not_looking;outside;mask;hand_occlusion;partial_end,0,479,dms-lab-v1.1

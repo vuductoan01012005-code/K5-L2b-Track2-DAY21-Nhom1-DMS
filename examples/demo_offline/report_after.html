@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Day 21 DMS — QC report</title><style>body{font-family:system-ui,sans-serif;margin:24px;color:#222}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid #ccc;padding:4px 6px;text-align:left;vertical-align:top}th{background:#f2f2f2;position:sticky;top:0}
+.blocker{background:#fdd}.error{background:#fec}.review{background:#eef}details{margin:12px 0;padding:8px 12px;border:1px solid #ddd;background:#fafafa}code{font-size:12px}.muted{color:#666}</style></head><body>
+<h1>Day 21 DMS — QC report</h1>
+<p class="muted">Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.</p>
+<p>Flags: <b>2</b> — blocker 0, error 0, review 2.
+Accuracy: <b>not_evaluated</b> (no gold used by the checker).</p>
+<details open><summary><b>Cách đọc báo cáo này</b></summary>
+<ol>
+<li>Mỗi dòng là một <b>flag = đề nghị kiểm tra</b>, không phải kết luận. Checker không dùng gold, không đo accuracy.</li>
+<li>Mức độ (màu dòng):<ul><li class="blocker"><b>blocker</b>: Dữ liệu chưa dùng được (sai mapping, thiếu quyền, export thiếu frame). Sửa trước mọi thứ khác; QC chưa có ý nghĩa khi còn blocker.</li><li class="error"><b>error</b>: Vi phạm một quy tắc của guideline. Gần như chắc là lỗi, nhưng vẫn mở CVAT xem bằng chứng trước khi sửa.</li><li class="review"><b>review</b>: Cần người xem: có thể đúng, có thể sai. Reviewer quyết định và ghi lý do; không tự động coi là lỗi.</li></ul></li>
+<li>Làm theo thứ tự: blocker → error → review. Với mỗi flag: bấm <i>open job/frame</i> (hoặc mở clip ở cột <i>clip</i>, frame ở cột
+<i>frames</i>; ảnh ở cột <i>evidence</i>), xem bằng chứng, đọc giải thích của luật ở bảng cuối trang.</li>
+<li>Ghi quyết định vào <code>qc/review_log.csv</code>: <code>confirmed</code> (lỗi thật, chưa sửa), <code>fixed</code> (đã sửa trên CVAT),
+<code>false_positive</code> (flag sai, nhãn đúng), <code>unresolved</code> (chưa đủ căn cứ), kèm <code>decision</code> và <code>evidence_ref</code>.</li>
+<li>Sửa trên CVAT, Save, export vào thư mục <b>mới</b>, chạy lại <code>normalize</code> + <code>check</code>, so hai lần bằng <code>compare</code>.</li>
+<li>Một lỗi gốc có thể sinh nhiều flag (ví dụ <code>EVENT_DURATION</code> + <code>EVENT_STATE_CONFLICT</code> liền nhau): sửa một lần, đếm một lỗi.</li>
+<li>Link <i>open job/frame</i> dùng CVAT_HOST và task ID của máy đã chạy <code>check</code>: chỉ mở đúng trên máy có task đó.</li>
+</ol>
+<p class="muted">Cột: <i>frames</i> = source_frame đầu–cuối; <i>observed</i> = điều checker thấy; <i>expected</i> = điều guideline yêu cầu;
+<i>issue_id</i> ổn định giữa các lần chạy (dùng để ghép before/after). Guideline: STUDENT_LAB.md mục 4.</p>
+</details>
+<h3>Units checked</h3><ul><li>clips: 1</li><li>state_frames: 480</li><li>state_frames_visible: 470</li><li>state_frames_unknown_any: 0</li><li>events: 4</li><li>events_confirmed: 3</li><li>events_pending: 1</li><li>landmark_images: 12</li><li>landmark_faces: 12</li><li>landmark_points: 600</li></ul><h3>By rule</h3><ul><li><code>EVENT_DURATION</code>: 1</li><li><code>VISIBILITY_MIN</code>: 1</li></ul>
+<table><thead><tr><th>issue_id</th><th>rule</th><th>severity</th><th>clip</th><th>frames</th><th>face</th><th>point</th><th>field</th>
+<th>observed</th><th>expected</th><th>job</th><th>evidence</th></tr></thead><tbody><tr class="review"><td><code>VISIBILITY_MIN-4b09d5a2eb</code></td><td><a href="#rule-VISIBILITY_MIN">VISIBILITY_MIN</a></td><td>review</td><td>demo-vid01</td><td>455–455</td><td>face-demo-drv</td><td></td><td>matphai</td><td>0 visible &lt; min 4</td><td>review: estimated points need evidence; if no evidence mark whole cluster outside with reason</td><td>90020 <a href="http://localhost:8080/tasks/9002/jobs/90020?frame=10" rel="noopener noreferrer">open job/frame</a></td><td>demo-vid01_f00455.png group 1</td></tr><tr class="review"><td><code>EVENT_DURATION-88dd7125e8</code></td><td><a href="#rule-EVENT_DURATION">EVENT_DURATION</a></td><td>review</td><td>demo-vid01</td><td>466–479</td><td></td><td></td><td>eyes_closed</td><td>14 frames, partial_start=0 partial_end=1</td><td>pending: clip boundary cuts the event; below &gt; 0.5 s (&gt;=16 frames @30fps) — reviewer decides, not a positive</td><td>90010 <a href="http://localhost:8080/tasks/9001/jobs/90010?frame=466" rel="noopener noreferrer">open job/frame</a></td><td>events.csv eyes_closed 466..479</td></tr></tbody></table>
+<h2>Giải thích các luật có trong báo cáo</h2>
+<table><thead><tr><th>rule</th><th>nghĩa là gì</th><th>xem gì trên CVAT</th><th>cách sửa thường gặp</th></tr></thead><tbody><tr id="rule-EVENT_DURATION"><td><code>EVENT_DURATION</code></td><td>Sự kiện ngắn hơn ngưỡng (eyes_closed ≥ 16 frame, yawn/phone ≥ 30 frame ở 30 fps; n = end − start + 1). Mức review: sự kiện bị biên clip cắt (pending).</td><td>Đếm frame từ start đến end trên CVAT (end+1 là frame đầu tiên false).</td><td>Nếu hành vi thật kéo dài hơn: sửa ranh giới theo bằng chứng. Nếu thật sự ngắn: đặt event=false. Chạm biên clip: giữ true, thêm review_reason=partial_event; công cụ ghi pending, không tính là sự kiện (§4.2).</td></tr><tr id="rule-VISIBILITY_MIN"><td><code>VISIBILITY_MIN</code></td><td>Cụm có ít điểm visible hơn mức tối thiểu: nhiều điểm đang được ước lượng.</td><td>Ảnh báo lỗi: điểm bị che có bằng chứng để ước lượng không (đường viền, đối xứng)?</td><td>Có bằng chứng: giữ occluded, ghi lý do vào review_log (false_positive). Không có: đặt cả cụm outside + lý do.</td></tr></tbody></table>
+</body></html>

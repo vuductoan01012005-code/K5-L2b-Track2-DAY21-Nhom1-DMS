@@ -1,0 +1,2 @@
+clip_id,source_id,source_uri,license_id,permission_ref,subject_id,session_id,camera_id,modality,width,height,fps_num,fps_den,frame_count,sha256,scenario_tags,source_start_pts,source_end_pts,guideline_version
+fx01,fixture,fixture://none,CC0-synthetic,perm-test,synthetic,s1,c1,synthetic_rgb,640,480,30,1,120,,fixture,0,119,dms-lab-v1.1

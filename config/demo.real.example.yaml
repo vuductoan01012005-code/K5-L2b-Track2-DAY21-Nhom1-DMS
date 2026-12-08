@@ -1,0 +1,35 @@
+# Example config for the REAL-media instructor demo (plan v1.2). Copy to <private root>/config/demo.yaml, e.g.
+#   ../instructor_private/demo/config/demo.yaml   (outside every git repo; media and gold never get committed)
+# and set `extends` to the absolute path of this repo's config/lab.yaml.
+extends: /ABSOLUTE/PATH/TO/day21-dms-lab/config/lab.yaml
+demo:
+  media_mode: real
+  class_start_checkpoint: review_ready   # show-style demo: class starts on finished labels (with seeded QC-01); students explore hands-on
+  clip_id: real-vid01
+  driver_id: drv-real01
+  face_uid: face-real-drv
+  calibration:                      # landmark-task image names (stills keep their own manifest rows, clip cal-real)
+    CAL-01: cal-real_cal-01_260701_tunm_no_glass__frame_000300.jpg
+    CAL-02: cal-real_cal-02_260701_tunm_glass__frame_000525.jpg
+    CAL-03: cal-real_cal-03_260701_tunm_no_glass__frame_000850.jpg
+  qc01:                             # seeded UI-fixable defect, TASK frames of the real clip
+    rule: EVENT_DURATION
+    field: phone_event
+    true_range_before: [216, 240]   # phone_event=true only 25 frames (< 30 = 1 s)
+    true_range_after: [216, 275]    # evidence: gaze=phone 216..275 (60 frames)
+  live_cluster: moingoai
+  cue:                              # VID-01 frames for the live cue sheet: [task_frame, what]
+    - [20, "talking on phone, phone at ear: gaze other -> phone_event FALSE (similar negative)"]
+    - [205, "last talking frame"]
+    - [216, "gaze=phone starts: phone_event TRUE"]
+    - [240, "QC-01 seeded wrong end (25 frames < 30)"]
+    - [241, "QC-01 fix: set phone_event=true here (keyframe), keep until 275"]
+    - [275, "last gaze=phone frame"]
+    - [276, "placing phone: phone_event FALSE"]
+    - [344, "head down, lids lowered: eye=half (not closed)"]
+  not_covered_real: [mask, sunglasses, yawn, eyes_closed_event_in_video, phone_event_near_threshold]
+cvat:
+  prefix: day21-demo-real
+assignment:
+  overlap_clip: null
+  overlap_anchors: 0

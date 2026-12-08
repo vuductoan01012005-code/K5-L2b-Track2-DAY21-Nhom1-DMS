@@ -1,0 +1,44 @@
+# Lab schema v1.1 (PROPOSAL — instructor approval required before use on a live project).
+guideline_version: "dms-lab-v1.1"
+state_label: face_state
+face_label: face
+state_fields:
+  eye_left:  [open, half, closed, occluded, unknown]
+  eye_right: [open, half, closed, occluded, unknown]
+  eye:       [open, half, closed, occluded, unknown]
+  mouth:     [closed, talk, yawn, other_open, occluded, unknown]
+  head:      [front, left, right, down, up, unknown]
+  gaze:      [road, mirror, cluster, side, phone, other, unknown]
+  review_reason: [none, occlusion, blur, asymmetric, ambiguous_target, ambiguous_action, partial_event, missing_frame, other]
+event_fields:
+  yawn_event: [unknown, "true", "false"]
+  eyes_closed_event: [unknown, "true", "false"]
+  phone_event: [unknown, "true", "false"]
+bool_fields: [can_review]
+immutable_fields:
+  role: [driver, passenger]
+  driver_id: text
+defaults:
+  eye_left: unknown
+  eye_right: unknown
+  eye: unknown
+  mouth: unknown
+  head: unknown
+  gaze: unknown
+  review_reason: none
+  can_review: "false"
+  yawn_event: unknown
+  eyes_closed_event: unknown
+  phone_event: unknown
+# event name -> (attribute, evidence rule)
+events:
+  yawn:        {attribute: yawn_event, evidence: {field: mouth, value: yawn}, rule: ge_1s}
+  eyes_closed: {attribute: eyes_closed_event, evidence: {field: eye, value: closed}, rule: gt_half_s}
+  phone:       {attribute: phone_event, evidence: {field: gaze, value: phone}, rule: ge_1s}
+# landmark task
+skeleton_attributes:
+  visibility_reason: [none, mask, glasses, sunglasses, hand, hair, out_of_image, blur, pose, other]
+face_attributes:
+  role: [driver, passenger]
+  face_uid: text
+visibility_values: [visible, occluded, outside]

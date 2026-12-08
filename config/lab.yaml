@@ -1,0 +1,36 @@
+# Day 21 DMS lab — shared configuration (student + demo). No secrets, no server IDs here.
+lab_id: day21-dms
+guideline_version: "dms-lab-v1.1"
+taxonomy: config/taxonomy.v1.1.yaml
+skeleton: config/skeleton50.yaml
+media:
+  fps_num: 30
+  fps_den: 1
+  frame_step: 1
+  min_duration_s: 12
+  max_duration_s: 20
+  require_cfr: true
+landmark:
+  tolerance_visible_px: 5      # per axis
+  tolerance_occluded_px: 20    # per axis
+qc:
+  release_max_rate: 0.05
+  rework_partial_max_rate: 0.10
+event_matching:
+  tiou_threshold: 0.5
+  boundary_tolerance_frames: 3   # B3 at CFR30
+paths:
+  manifests: data/manifests
+  prepared: data/prepared
+assignment:
+  overlap_clip: auto              # auto = first clip in clips.csv; annotated twice (replica r2)
+  overlap_anchors: 6              # first N anchors of that clip annotated twice
+  landmark_job_size: 0            # >0: split the landmark task into CVAT jobs of N images (group packages: one job per clip)
+cvat:
+  prefix: day21-g00               # override per group: day21-gXX ; demo uses day21-demo
+  scope_marker: "day21-lab-scope"
+  video_export_format: "CVAT for video 1.1"
+  image_export_format: "CVAT for images 1.1"
+  import_format: "CVAT 1.1"
+  state_labels: config/cvat_state_labels.json
+  skeleton_labels: config/cvat_skeleton_labels.json

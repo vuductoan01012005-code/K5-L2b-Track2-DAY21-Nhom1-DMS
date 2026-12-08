@@ -1,0 +1,29 @@
+{
+  "clip_id": "demo-vid01",
+  "guideline_version": "dms-lab-v1.1",
+  "created_by": "dms_lab demo prepare",
+  "format": "symbolic CVAT raw annotations (names, not server IDs)",
+  "checkpoints": {
+    "blank": {
+      "state": "b860cd35383e50a7faa4981846e50d1036cfee47b9ee0596242517bf8d4f0791",
+      "landmark": "f831b4bfbc3da3d610ae5bd6a99161de532220bd8c1a9699da0b1ddc4d50f653"
+    },
+    "prepared": {
+      "state": "cc4d44142c43a99c9760788df09c54279d0fb9dea19e2067ae3401d1dd7a135d",
+      "landmark": "d9bf9280970fed4832550d8f7fd88146b181757df06419de83463b05a9f8ff21"
+    },
+    "review_ready": {
+      "state": "75c5c7ce018b7c7c7f8ccc3df441555d6e7a082c6fa130079f29b0d2d8ecc4e2",
+      "landmark": "d9bf9280970fed4832550d8f7fd88146b181757df06419de83463b05a9f8ff21"
+    },
+    "corrected": {
+      "state": "4d6070800169cad685605c5b1ca3b720879309787c9b037f3069fd72ec5a019e",
+      "landmark": "d9bf9280970fed4832550d8f7fd88146b181757df06419de83463b05a9f8ff21"
+    }
+  },
+  "schema_sha256": {
+    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
+    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
+  },
+  "manifest_sha256": "fe4f2ec023723b6935950ff7d8693d7ad4dbce608de9e47b92848cf4be99cd93"
+}

@@ -1,0 +1,27 @@
+# Instructor adjudication for the demo flags (reviewer decisions, not automatic).
+# decision: confirmed | false_positive | accepted_pending | unresolved
+reviewer: instructor-demo
+guideline_version: dms-lab-v1.1
+decisions:
+  - rule_id: EVENT_DURATION
+    field: eyes_closed
+    frames: [150, 164]
+    decision: confirmed
+    root_cause: QC-01
+    reason: "QC-01. Both eyes closed 150..240 (91 frames) in the video; event attribute was ended at 164. Fix: eyes_closed_event=true at keyframe 165."
+  - rule_id: EVENT_STATE_CONFLICT
+    field: eyes_closed_event
+    frames: [165, 240]
+    decision: confirmed
+    root_cause: QC-01
+    reason: "Same root cause as QC-01 (counted once per layer in the QC form; listed for traceability)."
+  - rule_id: EVENT_DURATION
+    field: eyes_closed
+    frames: [466, 479]
+    decision: accepted_pending
+    reason: "Closure runs into the clip end (partial_end, 14 frames). Stays pending; not a positive and not a negative."
+  - rule_id: VISIBILITY_MIN
+    field: matphai
+    frames: [455, 455]
+    decision: false_positive
+    reason: "Hand covers the right eye; points are estimated from the visible eye shape and marked occluded (guideline: estimate when there is evidence)."

@@ -1,0 +1,5 @@
+clip_id,driver_id,event,start,end,start_pts_ms,end_pts_ms,duration_s,n_frames,partial_start,partial_end,status,source_export_sha256,guideline_version
+demo-vid01,drv-demo,yawn,260,300,8666.667,10033.333,1.366667,41,0,0,confirmed,54d19496d077f7ddd57906a59bfb10685d37d03b57a1d0fcf86a9fa8a735108c,dms-lab-v1.1
+demo-vid01,drv-demo,eyes_closed,150,164,5000.000,5500.000,0.500000,15,0,0,review,54d19496d077f7ddd57906a59bfb10685d37d03b57a1d0fcf86a9fa8a735108c,dms-lab-v1.1
+demo-vid01,drv-demo,eyes_closed,466,479,15533.333,16000.000,0.466667,14,0,1,pending,54d19496d077f7ddd57906a59bfb10685d37d03b57a1d0fcf86a9fa8a735108c,dms-lab-v1.1
+demo-vid01,drv-demo,phone,340,399,11333.333,13333.333,2.000000,60,0,0,confirmed,54d19496d077f7ddd57906a59bfb10685d37d03b57a1d0fcf86a9fa8a735108c,dms-lab-v1.1

@@ -1,0 +1,169 @@
+[
+  {
+    "name": "face_state",
+    "type": "rectangle",
+    "color": "#33ddff",
+    "attributes": [
+      {
+        "name": "role",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "driver",
+        "values": [
+          "driver",
+          "passenger"
+        ]
+      },
+      {
+        "name": "driver_id",
+        "mutable": false,
+        "input_type": "text",
+        "default_value": "",
+        "values": [
+          ""
+        ]
+      },
+      {
+        "name": "eye_left",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "open",
+          "half",
+          "closed",
+          "occluded"
+        ]
+      },
+      {
+        "name": "eye_right",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "open",
+          "half",
+          "closed",
+          "occluded"
+        ]
+      },
+      {
+        "name": "eye",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "open",
+          "half",
+          "closed",
+          "occluded"
+        ]
+      },
+      {
+        "name": "mouth",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "closed",
+          "talk",
+          "yawn",
+          "other_open",
+          "occluded"
+        ]
+      },
+      {
+        "name": "head",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "front",
+          "left",
+          "right",
+          "down",
+          "up"
+        ]
+      },
+      {
+        "name": "gaze",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "road",
+          "mirror",
+          "cluster",
+          "side",
+          "phone",
+          "other"
+        ]
+      },
+      {
+        "name": "review_reason",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "none",
+        "values": [
+          "none",
+          "occlusion",
+          "blur",
+          "asymmetric",
+          "ambiguous_target",
+          "ambiguous_action",
+          "partial_event",
+          "missing_frame",
+          "other"
+        ]
+      },
+      {
+        "name": "can_review",
+        "mutable": true,
+        "input_type": "checkbox",
+        "default_value": "false",
+        "values": [
+          "false"
+        ]
+      },
+      {
+        "name": "yawn_event",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      },
+      {
+        "name": "eyes_closed_event",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      },
+      {
+        "name": "phone_event",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      }
+    ]
+  }
+]

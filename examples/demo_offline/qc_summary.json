@@ -1,0 +1,62 @@
+{
+  "per_layer_units": {
+    "clips": 1,
+    "state_frames": 480,
+    "state_frames_visible": 470,
+    "state_frames_unknown_any": 0,
+    "events": 4,
+    "events_confirmed": 3,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "decision_before": {
+    "decision": "Rework (batch)",
+    "reasons": [
+      "error rate > 10% in layer(s) ['B_events']"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 470,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "B_events": {
+        "n": 4,
+        "confirmed_errors": 1,
+        "rate": 0.25
+      }
+    }
+  },
+  "decision_after": {
+    "decision": "Release",
+    "reasons": [
+      "every layer <= 5%, no unresolved critical/systemic issue, review complete"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 470,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "B_events": {
+        "n": 4,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    },
+    "caveat": "Decision on the checked sample only; not a product/Euro NCAP claim."
+  },
+  "note": "Sample-based decision on the synthetic demo clip; not a product claim."
+}

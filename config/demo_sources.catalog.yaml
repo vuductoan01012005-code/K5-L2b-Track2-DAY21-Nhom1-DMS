@@ -1,0 +1,59 @@
+# Source catalog for real instructor-demo media (plan v1.2 §3.4). Committed; contains NO media, tokens or
+# participant data. `demo acquire` only fetches URLs listed here AND approved in the private
+# <root>/acquisition/sources.approved.yaml. Re-check URLs, sizes and terms before every run.
+checked_on: "2026-11-30"
+sources:
+  vinuni_local:
+    title: "VinUni course DMS sample (Bài 3 lmk50, NIR cabin, glass / no-glass)"
+    access: local            # files already on the instructor machine / class storage
+    license: course-internal
+    modality: nir
+    capture_context: recorded_real_person
+    behavior_context: staged
+    notes: "Image sequences + CVAT 1.1 lmk50 GT on every 5th frame. Source fps is NOT documented: temporal use blocked until the owner states it."
+  driveact:
+    title: "Drive&Act (Martin et al., ICCV 2019)"
+    access: direct
+    homepage: https://www.driveandact.com/
+    license: research-only
+    citation: "M. Martin et al., Drive&Act: A Multi-modal Dataset for Fine-grained Driver Behavior Recognition in Autonomous Vehicles, ICCV 2019."
+    modality: nir
+    capture_context: recorded_real_person
+    behavior_context: staged
+    allowed_hosts: [www.driveandact.com]
+    files:
+      a_column_driver: {url: "https://www.driveandact.com/dataset/a_column_driver.zip", kind: zip, modality: nir}
+      inner_mirror:    {url: "https://www.driveandact.com/dataset/inner_mirror.zip", kind: zip, modality: nir}
+      kinect_color:    {url: "https://www.driveandact.com/dataset/kinect_color.zip", kind: zip, modality: rgb}
+      activities_3s:   {url: "https://www.driveandact.com/dataset/iccv_activities_3s.zip", kind: zip, modality: labels}
+  nitymed:
+    title: "NITYMED (Petrellis et al., University of Peloponnese)"
+    access: form             # academic access form must be filled by the instructor; agent never fills it
+    homepage: https://datasets.esdalab.ece.uop.gr/
+    form: https://datasets.esdalab.ece.uop.gr/elementor-65/
+    license: CC-BY-4.0
+    modality: rgb
+    capture_context: recorded_real_person
+    behavior_context: staged
+    notes: "25 fps MP4; prefer HDTV720 Yawning / Microsleep; import browser downloads with --from-local."
+  yawdd:
+    title: "YawDD (Abtahi et al.)"
+    access: login            # IEEE DataPort login
+    homepage: https://doi.org/10.21227/e1qm-hb90
+    license: CC-BY (check per-participant display permission)
+    modality: rgb
+    capture_context: recorded_real_person
+    behavior_context: staged
+    notes: "Archive ~4.94 GB: stop at size report and ask for budget approval."
+  dmd2026:
+    title: "DMD 2026 revision (Vicomtech)"
+    access: login
+    homepage: https://dmd.vicomtech.org/
+    license: CC-BY-NC-ND-4.0
+    modality: rgb
+    capture_context: recorded_real_person
+    behavior_context: staged
+    portals:
+      gaze_hands: https://opendatasets.vicomtech.org/di21-dmd-dataset-gaze/8433939e
+      drowsiness: https://opendatasets.vicomtech.org/di21-dmd-dataset-drowsiness/99e2fbd7
+      distraction: https://opendatasets.vicomtech.org/di21-dmd-dataset-distraction-rgb-ir/a268f10c

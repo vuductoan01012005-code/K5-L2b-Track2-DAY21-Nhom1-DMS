@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>8</id>
+      <name>day21-g00-landmark-images</name>
+      <size>2</size>
+      <mode>annotation</mode>
+      <start_frame>0</start_frame>
+      <stop_frame>1</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+          <segment>
+            <id>80</id>
+            <start>0</start>
+            <stop>1</stop>
+          </segment>
+      </segments>
+    </task>
+    <synthetic_fixture>true</synthetic_fixture>
+  </meta>
+  <image id="0" name="fx01_f00020.png" width="640" height="480">
+    <box label="face" source="manual" occluded="0" xtl="214.00" ytl="106.00" xbr="426.00" ybr="392.00" z_order="0" group_id="1">
+      <attribute name="role">driver</attribute>
+      <attribute name="face_uid">f1</attribute>
+    </box>
+    <skeleton label="longmaytrai" source="manual" z_order="0" group_id="1">
+      <points label="p0" source="manual" outside="0" occluded="0" points="246.50,211.90">
+      </points>
+      <points label="p1" source="manual" outside="0" occluded="0" points="260.00,207.66">
+      </points>
+      <points label="p2" source="manual" outside="0" occluded="0" points="273.50,205.90">
+      </points>
+      <points label="p3" source="manual" outside="0" occluded="0" points="287.00,207.66">
+      </points>
+      <points label="p4" source="manual" outside="0" occluded="0" points="300.50,211.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="longmayphai" source="manual" z_order="0" group_id="1">
+      <points label="p5" source="manual" outside="0" occluded="0" points="340.50,211.90">
+      </points>
+      <points label="p6" source="manual" outside="0" occluded="0" points="354.00,207.66">
+      </points>
+      <points label="p7" source="manual" outside="0" occluded="0" points="367.50,205.90">
+      </points>
+      <points label="p8" source="manual" outside="0" occluded="0" points="381.00,207.66">
+      </points>
+      <points label="p9" source="manual" outside="0" occluded="0" points="394.50,211.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="songmui" source="manual" z_order="0" group_id="1">
+      <points label="p10" source="manual" outside="0" occluded="0" points="320.50,234.90">
+      </points>
+      <points label="p11" source="manual" outside="0" occluded="0" points="320.50,251.57">
+      </points>
+      <points label="p12" source="manual" outside="0" occluded="0" points="320.50,268.23">
+      </points>
+      <points label="p13" source="manual" outside="0" occluded="0" points="320.50,284.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="mattrai" source="manual" z_order="0" group_id="1">
+      <points label="p14" source="manual" outside="0" occluded="0" points="257.50,238.90">
+      </points>
+      <points label="p15" source="manual" outside="0" occluded="0" points="268.00,231.40">
+      </points>
+      <points label="p16" source="manual" outside="0" occluded="0" points="278.50,228.90">
+      </points>
+      <points label="p17" source="manual" outside="0" occluded="0" points="289.00,231.40">
+      </points>
+      <points label="p18" source="manual" outside="0" occluded="0" points="299.50,238.90">
+      </points>
+      <points label="p19" source="manual" outside="0" occluded="0" points="289.00,244.90">
+      </points>
+      <points label="p20" source="manual" outside="0" occluded="0" points="278.50,246.90">
+      </points>
+      <points label="p21" source="manual" outside="0" occluded="0" points="268.00,244.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="matphai" source="manual" z_order="0" group_id="1">
+      <points label="p22" source="manual" outside="0" occluded="0" points="341.50,238.90">
+      </points>
+      <points label="p23" source="manual" outside="0" occluded="0" points="352.00,231.40">
+      </points>
+      <points label="p24" source="manual" outside="0" occluded="0" points="362.50,228.90">
+      </points>
+      <points label="p25" source="manual" outside="0" occluded="0" points="373.00,231.40">
+      </points>
+      <points label="p26" source="manual" outside="0" occluded="0" points="383.50,238.90">
+      </points>
+      <points label="p27" source="manual" outside="0" occluded="0" points="373.00,244.90">
+      </points>
+      <points label="p28" source="manual" outside="0" occluded="0" points="362.50,246.90">
+      </points>
+      <points label="p29" source="manual" outside="0" occluded="0" points="352.00,244.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="moingoai" source="manual" z_order="0" group_id="1">
+      <points label="p30" source="manual" outside="0" occluded="0" points="286.50,320.90">
+      </points>
+      <points label="p31" source="manual" outside="0" occluded="0" points="297.83,316.00">
+      </points>
+      <points label="p32" source="manual" outside="0" occluded="0" points="309.17,314.25">
+      </points>
+      <points label="p33" source="manual" outside="0" occluded="0" points="320.50,313.90">
+      </points>
+      <points label="p34" source="manual" outside="0" occluded="0" points="331.83,314.25">
+      </points>
+      <points label="p35" source="manual" outside="0" occluded="0" points="343.17,316.00">
+      </points>
+      <points label="p36" source="manual" outside="0" occluded="0" points="354.50,320.90">
+      </points>
+      <points label="p37" source="manual" outside="0" occluded="0" points="343.17,326.50">
+      </points>
+      <points label="p38" source="manual" outside="0" occluded="0" points="331.83,328.50">
+      </points>
+      <points label="p39" source="manual" outside="0" occluded="0" points="320.50,328.90">
+      </points>
+      <points label="p40" source="manual" outside="0" occluded="0" points="309.17,328.50">
+      </points>
+      <points label="p41" source="manual" outside="0" occluded="0" points="297.83,326.50">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="moitrong" source="manual" z_order="0" group_id="1">
+      <points label="p42" source="manual" outside="0" occluded="0" points="297.38,320.90">
+      </points>
+      <points label="p43" source="manual" outside="0" occluded="0" points="308.94,320.90">
+      </points>
+      <points label="p44" source="manual" outside="0" occluded="0" points="320.50,320.90">
+      </points>
+      <points label="p45" source="manual" outside="0" occluded="0" points="332.06,320.90">
+      </points>
+      <points label="p46" source="manual" outside="0" occluded="0" points="343.62,320.90">
+      </points>
+      <points label="p47" source="manual" outside="0" occluded="0" points="332.06,320.90">
+      </points>
+      <points label="p48" source="manual" outside="0" occluded="0" points="320.50,320.90">
+      </points>
+      <points label="p49" source="manual" outside="0" occluded="0" points="308.94,320.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+  </image>
+  <image id="1" name="fx01_f00070.png" width="640" height="480">
+    <box label="face" source="manual" occluded="0" xtl="214.00" ytl="106.00" xbr="426.00" ybr="392.00" z_order="0" group_id="1">
+      <attribute name="role">driver</attribute>
+      <attribute name="face_uid">f1</attribute>
+    </box>
+    <skeleton label="longmaytrai" source="manual" z_order="0" group_id="1">
+      <points label="p0" source="manual" outside="0" occluded="0" points="246.50,211.90">
+      </points>
+      <points label="p1" source="manual" outside="0" occluded="0" points="260.00,207.66">
+      </points>
+      <points label="p2" source="manual" outside="0" occluded="0" points="273.50,205.90">
+      </points>
+      <points label="p3" source="manual" outside="0" occluded="0" points="287.00,207.66">
+      </points>
+      <points label="p4" source="manual" outside="0" occluded="0" points="300.50,211.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="longmayphai" source="manual" z_order="0" group_id="1">
+      <points label="p5" source="manual" outside="0" occluded="0" points="340.50,211.90">
+      </points>
+      <points label="p6" source="manual" outside="0" occluded="0" points="354.00,207.66">
+      </points>
+      <points label="p7" source="manual" outside="0" occluded="0" points="367.50,205.90">
+      </points>
+      <points label="p8" source="manual" outside="0" occluded="0" points="381.00,207.66">
+      </points>
+      <points label="p9" source="manual" outside="0" occluded="0" points="394.50,211.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="songmui" source="manual" z_order="0" group_id="1">
+      <points label="p10" source="manual" outside="0" occluded="0" points="320.50,234.90">
+      </points>
+      <points label="p11" source="manual" outside="0" occluded="0" points="320.50,251.57">
+      </points>
+      <points label="p12" source="manual" outside="0" occluded="1" points="320.50,268.23">
+      </points>
+      <points label="p13" source="manual" outside="0" occluded="1" points="320.50,284.90">
+      </points>
+      <attribute name="visibility_reason">mask</attribute>
+    </skeleton>
+    <skeleton label="mattrai" source="manual" z_order="0" group_id="1">
+      <points label="p14" source="manual" outside="0" occluded="0" points="257.50,238.90">
+      </points>
+      <points label="p15" source="manual" outside="0" occluded="0" points="268.00,231.40">
+      </points>
+      <points label="p16" source="manual" outside="0" occluded="0" points="278.50,228.90">
+      </points>
+      <points label="p17" source="manual" outside="0" occluded="0" points="289.00,231.40">
+      </points>
+      <points label="p18" source="manual" outside="0" occluded="0" points="299.50,238.90">
+      </points>
+      <points label="p19" source="manual" outside="0" occluded="0" points="289.00,244.90">
+      </points>
+      <points label="p20" source="manual" outside="0" occluded="0" points="278.50,246.90">
+      </points>
+      <points label="p21" source="manual" outside="0" occluded="0" points="268.00,244.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="matphai" source="manual" z_order="0" group_id="1">
+      <points label="p22" source="manual" outside="0" occluded="0" points="341.50,238.90">
+      </points>
+      <points label="p23" source="manual" outside="0" occluded="0" points="352.00,231.40">
+      </points>
+      <points label="p24" source="manual" outside="0" occluded="0" points="362.50,228.90">
+      </points>
+      <points label="p25" source="manual" outside="0" occluded="0" points="373.00,231.40">
+      </points>
+      <points label="p26" source="manual" outside="0" occluded="0" points="383.50,238.90">
+      </points>
+      <points label="p27" source="manual" outside="0" occluded="0" points="373.00,244.90">
+      </points>
+      <points label="p28" source="manual" outside="0" occluded="0" points="362.50,246.90">
+      </points>
+      <points label="p29" source="manual" outside="0" occluded="0" points="352.00,244.90">
+      </points>
+      <attribute name="visibility_reason">none</attribute>
+    </skeleton>
+    <skeleton label="moingoai" source="manual" z_order="0" group_id="1">
+      <points label="p30" source="manual" outside="1" occluded="0" points="286.50,320.90">
+      </points>
+      <points label="p31" source="manual" outside="1" occluded="0" points="297.83,316.00">
+      </points>
+      <points label="p32" source="manual" outside="1" occluded="0" points="309.17,314.25">
+      </points>
+      <points label="p33" source="manual" outside="1" occluded="0" points="320.50,313.90">
+      </points>
+      <points label="p34" source="manual" outside="1" occluded="0" points="331.83,314.25">
+      </points>
+      <points label="p35" source="manual" outside="1" occluded="0" points="343.17,316.00">
+      </points>
+      <points label="p36" source="manual" outside="1" occluded="0" points="354.50,320.90">
+      </points>
+      <points label="p37" source="manual" outside="1" occluded="0" points="343.17,326.50">
+      </points>
+      <points label="p38" source="manual" outside="1" occluded="0" points="331.83,328.50">
+      </points>
+      <points label="p39" source="manual" outside="1" occluded="0" points="320.50,328.90">
+      </points>
+      <points label="p40" source="manual" outside="1" occluded="0" points="309.17,328.50">
+      </points>
+      <points label="p41" source="manual" outside="1" occluded="0" points="297.83,326.50">
+      </points>
+      <attribute name="visibility_reason">mask</attribute>
+    </skeleton>
+    <skeleton label="moitrong" source="manual" z_order="0" group_id="1">
+      <points label="p42" source="manual" outside="1" occluded="0" points="297.38,320.90">
+      </points>
+      <points label="p43" source="manual" outside="1" occluded="0" points="308.94,320.90">
+      </points>
+      <points label="p44" source="manual" outside="1" occluded="0" points="320.50,320.90">
+      </points>
+      <points label="p45" source="manual" outside="1" occluded="0" points="332.06,320.90">
+      </points>
+      <points label="p46" source="manual" outside="1" occluded="0" points="343.62,320.90">
+      </points>
+      <points label="p47" source="manual" outside="1" occluded="0" points="332.06,320.90">
+      </points>
+      <points label="p48" source="manual" outside="1" occluded="0" points="320.50,320.90">
+      </points>
+      <points label="p49" source="manual" outside="1" occluded="0" points="308.94,320.90">
+      </points>
+      <attribute name="visibility_reason">mask</attribute>
+    </skeleton>
+  </image>
+</annotations>

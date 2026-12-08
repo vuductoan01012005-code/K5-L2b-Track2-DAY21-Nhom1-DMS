@@ -1,0 +1,26 @@
+# Instructor demo config — inherits config/lab.yaml. No server IDs or secrets here:
+# real task/job IDs are written by `demo provision` into demo/manifests/tasks.json (gitignored).
+extends: ../../config/lab.yaml
+demo:
+  class_start_checkpoint: review_ready   # show-style demo: class starts on finished labels (with seeded QC-01); students explore hands-on
+  clip_id: demo-vid01
+  driver_id: drv-demo
+  face_uid: face-demo-drv
+  calibration:            # anchor frames of demo-vid01 used as calibration cases
+    CAL-01: 30            # clear face, 7 clusters / 50 IDs
+    CAL-02: 435           # surgical mask: lips outside (reason mask), nose tip occluded
+    CAL-03: 200           # eyes closed: coincident lid points are VALID
+  qc01:
+    rule: EVENT_DURATION
+    field: eyes_closed_event
+    true_range_before: [150, 164]   # seeded mistake (15 frames, < 16)
+    true_range_after: [150, 240]    # evidence: both eyes closed 150..240 (91 frames)
+  live_cluster: moingoai  # cluster left unlabelled on CAL-01 in snapshot `blank`
+paths:
+  manifests: demo/manifests
+  prepared: demo/media
+cvat:
+  prefix: day21-demo
+assignment:
+  overlap_clip: null
+  overlap_anchors: 0

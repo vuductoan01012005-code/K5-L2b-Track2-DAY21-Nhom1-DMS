@@ -1,0 +1,32 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/prepared/
+/work/
+/reports/
+/exports/
+submissions/*
+!submissions/.gitkeep
+demo/media/
+demo/runs/
+demo/manifests/tasks.json
+demo/backups/
+*.mp4
+.DS_Store
+demo/manifests/assignments.csv
+instructor_private/
+*.task
+
+# group package and working folders: never commit (group repos are public; LaPa licence forbids redistribution).
+# Only submission/ (text labels and reports, no media) is committed.
+/data/
+/qc/
+submission.zip
+day21-g*-package.zip
+submission/**/*.mp4
+submission/**/*.png
+submission/**/*.jpg
+submission/**/*.jpeg

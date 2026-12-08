@@ -1,0 +1,17 @@
+# Copy to data/manifests/sources.yaml and fill with REAL permission references.
+# Never commit consent forms, real names or biometric identifiers.
+sources:
+  - source_id: synth-v1
+    kind: synthetic_render          # synthetic_render | approved_media
+    license_id: CC0-synthetic
+    permission_ref: perm-synth-0001  # points to a private permission register
+    allowed_purpose: [teaching, annotation, derivative_annotation]
+    redistribute: true
+    expires: null
+  # - source_id: cabin-day16
+  #   kind: approved_media
+  #   license_id: course-internal
+  #   permission_ref: perm-XXXX
+  #   allowed_purpose: [teaching, annotation]
+  #   redistribute: false
+  #   expires: 2027-06-30

@@ -1,0 +1,93 @@
+{
+  "clean": [],
+  "corrupt": [
+    {
+      "issue_id": "EYE_AGGREGATE_MISMATCH-31812ace84",
+      "rule_id": "EYE_AGGREGATE_MISMATCH",
+      "severity": "error",
+      "frames": [
+        10,
+        12
+      ],
+      "field": "eye",
+      "point_id": ""
+    },
+    {
+      "issue_id": "UNKNOWN_NO_REASON-b96fe935ec",
+      "rule_id": "UNKNOWN_NO_REASON",
+      "severity": "review",
+      "frames": [
+        5,
+        8
+      ],
+      "field": "gaze",
+      "point_id": ""
+    },
+    {
+      "issue_id": "EVENT_STATE_CONFLICT-6c4bf7d0c4",
+      "rule_id": "EVENT_STATE_CONFLICT",
+      "severity": "error",
+      "frames": [
+        45,
+        49
+      ],
+      "field": "eyes_closed_event",
+      "point_id": ""
+    },
+    {
+      "issue_id": "EVENT_DURATION-3ccb9f3413",
+      "rule_id": "EVENT_DURATION",
+      "severity": "error",
+      "frames": [
+        30,
+        44
+      ],
+      "field": "eyes_closed",
+      "point_id": ""
+    },
+    {
+      "issue_id": "MISSING_POINT_ID-9392011f92",
+      "rule_id": "MISSING_POINT_ID",
+      "severity": "error",
+      "frames": [
+        20,
+        20
+      ],
+      "field": "matphai",
+      "point_id": 27
+    },
+    {
+      "issue_id": "INVALID_COORD-e06da4a815",
+      "rule_id": "INVALID_COORD",
+      "severity": "error",
+      "frames": [
+        20,
+        20
+      ],
+      "field": "mattrai",
+      "point_id": "20"
+    },
+    {
+      "issue_id": "OUTSIDE_REASON-8a4b21f24d",
+      "rule_id": "OUTSIDE_REASON",
+      "severity": "review",
+      "frames": [
+        70,
+        70
+      ],
+      "field": "moitrong",
+      "point_id": ""
+    },
+    {
+      "issue_id": "VISIBILITY_MIN-7f280527f6",
+      "rule_id": "VISIBILITY_MIN",
+      "severity": "review",
+      "frames": [
+        70,
+        70
+      ],
+      "field": "moitrong",
+      "point_id": ""
+    }
+  ]
+}

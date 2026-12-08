@@ -1,0 +1,42 @@
+# Facial Landmark 50 — Bai 3 V1 (W4–W6). Point IDs and the 7 skeleton names are FIXED.
+# Left/right are "theo anh" (image left/right), not the driver's anatomical side.
+# Anything beyond IDs/names (edges, min_visible, mirror map) is lab schema v1.1 PROPOSAL,
+# to be approved by the instructor. Do not change the IDs of a live project.
+schema_version: "bai3-v1+lab-v1.1"
+point_label_format: "p{id}"          # CVAT sublabel name inside each skeleton
+skeletons:
+  longmaytrai: {ids: [0, 1, 2, 3, 4], closed: false, min_visible: 3, desc: "long may trai (theo anh), ngoai -> trong"}
+  longmayphai: {ids: [5, 6, 7, 8, 9], closed: false, min_visible: 3, desc: "long may phai (theo anh), trong -> ngoai"}
+  songmui:     {ids: [10, 11, 12, 13], closed: false, min_visible: 2, desc: "song mui, tren xuong"}
+  mattrai:     {ids: [14, 15, 16, 17, 18, 19, 20, 21], closed: true, min_visible: 4, desc: "14 goc ngoai, 15-17 mi tren, 18 goc trong, 19-21 mi duoi"}
+  matphai:     {ids: [22, 23, 24, 25, 26, 27, 28, 29], closed: true, min_visible: 4, desc: "22 goc trong, 23-25 mi tren, 26 goc ngoai, 27-29 mi duoi"}
+  moingoai:    {ids: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41], closed: true, min_visible: 6, desc: "30 khoe trai, 31-35 vien tren, 36 khoe phai, 37-41 vien duoi"}
+  moitrong:    {ids: [42, 43, 44, 45, 46, 47, 48, 49], closed: true, min_visible: 4, desc: "42 khoe trong trai, 43-45 tren, 46 khoe trong phai, 47-49 duoi"}
+# EAR 6-point mapping per slide (corners, vertical pairs)
+ear:
+  left:  {corners: [14, 18], pairs: [[15, 21], [17, 19]]}
+  right: {corners: [22, 26], pairs: [[23, 29], [25, 27]]}
+# Candidate mirror permutation (bonus, instructor must verify against the official figure)
+mirror_pairs:
+  - [0, 9]
+  - [1, 8]
+  - [2, 7]
+  - [3, 6]
+  - [4, 5]
+  - [14, 26]
+  - [15, 25]
+  - [16, 24]
+  - [17, 23]
+  - [18, 22]
+  - [19, 29]
+  - [20, 28]
+  - [21, 27]
+  - [30, 36]
+  - [31, 35]
+  - [32, 34]
+  - [37, 41]
+  - [38, 40]
+  - [42, 46]
+  - [43, 45]
+  - [47, 49]
+mirror_fixed: [10, 11, 12, 13, 33, 39, 44, 48]

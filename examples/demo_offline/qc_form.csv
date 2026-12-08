@@ -1,0 +1,16 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,demo-vid01,all,pass,,"state values valid (enum, one state per group per frame)",instructor-demo,2026-11-29,48a6e87d28e9
+A,A2,demo-vid01,all,pass,,eye threshold open<20% / half 20-80% / closed>=80%,instructor-demo,2026-11-29,48a6e87d28e9
+A,A3,demo-vid01,all,pass,,glasses / mask handled (no guessing under occlusion),instructor-demo,2026-11-29,48a6e87d28e9
+A,A4,demo-vid01,all,pass,,IR / modality recorded honestly (no gray-as-NIR),instructor-demo,2026-11-29,48a6e87d28e9
+A,A5,demo-vid01,all,pass,,review flag + review_reason set where needed,instructor-demo,2026-11-29,48a6e87d28e9
+A,A6,demo-vid01,all,review_ok,VISIBILITY_MIN-4b09d5a2eb,landmark group / 7 clusters / 50 IDs / visibility,instructor-demo,2026-11-29,48a6e87d28e9
+A,A7,demo-vid01,all,pass,,landmark position / geometry,instructor-demo,2026-11-29,48a6e87d28e9
+A,A8,demo-vid01,all,pass,,correct driver + data permission,instructor-demo,2026-11-29,48a6e87d28e9
+B,B1,demo-vid01,all,pass,,event range inside clip,instructor-demo,2026-11-29,48a6e87d28e9
+B,B2,demo-vid01,all,fail_fixed,EVENT_DURATION-08f1b6342c,event duration threshold (16 / 30 frames @30fps),instructor-demo,2026-11-29,48a6e87d28e9
+B,B3,demo-vid01,all,fail_fixed,EVENT_DURATION-08f1b6342c,"event boundaries (start true, end+1 false) within 3 frames",instructor-demo,2026-11-29,48a6e87d28e9
+B,B4,demo-vid01,all,fail_fixed,EVENT_STATE_CONFLICT-5a895d627a,missed / extra events,instructor-demo,2026-11-29,48a6e87d28e9
+B,B5,demo-vid01,all,pass,,overlap / save state,instructor-demo,2026-11-29,48a6e87d28e9
+B,B6,demo-vid01,all,review_ok,EVENT_DURATION-88dd7125e8,unknown / partial / outside handling,instructor-demo,2026-11-29,48a6e87d28e9
+B,B7,demo-vid01,all,pass,,events consistent with export + version,instructor-demo,2026-11-29,48a6e87d28e9

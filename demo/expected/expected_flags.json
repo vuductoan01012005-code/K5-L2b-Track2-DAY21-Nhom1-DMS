@@ -1,0 +1,73 @@
+{
+  "note": "computed by demo prepare on offline fixtures; same engine as live",
+  "before": {
+    "EVENT_DURATION-08f1b6342c": {
+      "rule_id": "EVENT_DURATION",
+      "severity": "error",
+      "clip_id": "demo-vid01",
+      "frames": [
+        150,
+        164
+      ],
+      "field": "eyes_closed",
+      "observed": "15 frames = 15/30s"
+    },
+    "EVENT_DURATION-88dd7125e8": {
+      "rule_id": "EVENT_DURATION",
+      "severity": "review",
+      "clip_id": "demo-vid01",
+      "frames": [
+        466,
+        479
+      ],
+      "field": "eyes_closed",
+      "observed": "14 frames, partial_start=0 partial_end=1"
+    },
+    "EVENT_STATE_CONFLICT-5a895d627a": {
+      "rule_id": "EVENT_STATE_CONFLICT",
+      "severity": "error",
+      "clip_id": "demo-vid01",
+      "frames": [
+        165,
+        240
+      ],
+      "field": "eyes_closed_event",
+      "observed": "eye=closed for 91 frames (150..240) but eyes_closed_event=false"
+    },
+    "VISIBILITY_MIN-4b09d5a2eb": {
+      "rule_id": "VISIBILITY_MIN",
+      "severity": "review",
+      "clip_id": "demo-vid01",
+      "frames": [
+        455,
+        455
+      ],
+      "field": "matphai",
+      "observed": "0 visible < min 4"
+    }
+  },
+  "after": {
+    "EVENT_DURATION-88dd7125e8": {
+      "rule_id": "EVENT_DURATION",
+      "severity": "review",
+      "clip_id": "demo-vid01",
+      "frames": [
+        466,
+        479
+      ],
+      "field": "eyes_closed",
+      "observed": "14 frames, partial_start=0 partial_end=1"
+    },
+    "VISIBILITY_MIN-4b09d5a2eb": {
+      "rule_id": "VISIBILITY_MIN",
+      "severity": "review",
+      "clip_id": "demo-vid01",
+      "frames": [
+        455,
+        455
+      ],
+      "field": "matphai",
+      "observed": "0 visible < min 4"
+    }
+  }
+}

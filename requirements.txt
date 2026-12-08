@@ -1,0 +1,6 @@
+PyYAML>=6.0
+defusedxml>=0.7
+numpy>=1.26
+opencv-python-headless>=4.9
+requests>=2.31
+pytest>=8.0
